@@ -1,6 +1,6 @@
-# 📊 Student Performance Analysis
+# Student Performance Analysis
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes factors that influence student academic performance using Python for data cleaning, exploratory data analysis (EDA), feature engineering, and visualization.
 
@@ -8,7 +8,7 @@ The objective is to identify relationships between student scores and factors su
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Clean and preprocess the student performance dataset.
 - Perform Exploratory Data Analysis (EDA).
@@ -20,7 +20,7 @@ The objective is to identify relationships between student scores and factors su
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Student_performance.ipynb   # Main Jupyter Notebook
@@ -31,7 +31,7 @@ images/                     # Visualizations (optional)
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Jupyter Notebook
@@ -42,7 +42,7 @@ images/                     # Visualizations (optional)
 
 ---
 
-## 📊 Analysis Performed
+##  Analysis Performed
 
 ### Data Cleaning
 - Missing value handling
@@ -64,7 +64,7 @@ images/                     # Visualizations (optional)
 
 ---
 
-## 📈 Visualizations
+##  Visualizations
 
 The notebook contains various visualizations including:
 
@@ -77,7 +77,7 @@ The notebook contains various visualizations including:
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone the repository
 
@@ -113,7 +113,7 @@ and run all cells.
 
 ---
 
-## 📌 Key Learning Outcomes
+##  Key Learning Outcomes
 
 - Data preprocessing techniques
 - Exploratory Data Analysis (EDA)
@@ -124,7 +124,7 @@ and run all cells.
 
 ---
 
-## 📷 Sample Outputs
+##  Sample Outputs
 
 The notebook generates visualizations that help understand:
 
@@ -136,7 +136,7 @@ The notebook generates visualizations that help understand:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Surya S**
 
